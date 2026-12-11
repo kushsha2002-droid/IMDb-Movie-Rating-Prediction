@@ -6,7 +6,7 @@
 
 This regression case study examines associations between movie attributes and ratings in the **IMDb Top 1000** dataset using exploratory data analysis and multiple linear regression.
 
-> **Note:** Rebuilt from a December 2025 group course project. On **November 17, 2026**, the rebuilt code was run on the supplied IMDb Top 1000 CSV and **reproduced the originally reported OLS metrics to the reported precision**. Separate held-out test scores were also calculated; see [verified results](reports/verified_results.md).
+> **Note:** Rebuilt from a December 2025 group regression project. On **November 17, 2026**, the rebuilt code was run on the supplied IMDb Top 1000 CSV and **reproduced the originally reported OLS metrics to the reported precision**. Separate held-out test scores were also calculated; see [verified results](reports/verified_results.md).
 
 ## Research question and features
 
@@ -14,7 +14,7 @@ This regression case study examines associations between movie attributes and ra
 
 ## Verified regression results
 
-The rounded **in-sample OLS statistics from the original coursework have been reproduced** using the 1,000-movie dataset and the rebuilt regression pipeline:
+The rounded **in-sample OLS statistics from the original group analysis have been reproduced** using the 1,000-movie dataset and the rebuilt regression pipeline:
 
 | In-sample measure | Reproduced |
 |---|---:|
@@ -86,4 +86,4 @@ The `images/` charts are SVG reproductions of the Python-generated PNG figures; 
 
 ## Academic context
 
-Adapted for a personal portfolio from a December 2025 course group project. The code here was rewritten for portfolio use and is not a copy of the originally submitted code.
+Adapted for a personal portfolio from a December 2025 group regression project. The code here was rewritten for portfolio use and is not a copy of the originally submitted code.
