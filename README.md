@@ -4,7 +4,7 @@
 
 ## Overview
 
-Can we explain differences in IMDb ratings using attributes of movies? This project analyzes the **IMDb Top 1000** dataset using exploratory data analysis and multiple linear regression.
+This regression case study examines associations between movie attributes and ratings in the **IMDb Top 1000** dataset using exploratory data analysis and multiple linear regression.
 
 > **Reconstruction & verification note:** This repository reconstructs a December 2025 Group 11 course project; the original submitted notebook has not been recovered. On **November 17, 2026**, the reconstructed code was run on the supplied IMDb Top 1000 CSV and **reproduced the historical OLS metrics to the reported precision**. Separate held-out test scores were also calculated; see [verified results](reports/verified_results.md).
 
@@ -38,7 +38,7 @@ In-sample R² describes explained variation in the fitted data; it is **not held
 - `data/README.md`: instructions for obtaining the dataset
 - `requirements.txt`: Python dependencies
 
-## Dataset and setup
+## Data access and reproducibility
 
 Download [IMDb Dataset of Top 1000 Movies and TV Shows](https://www.kaggle.com/datasets/harshitshankhdhar/imdb-dataset-of-top-1000-movies-and-tv-shows) and save its CSV as `data/imdb_top_1000.csv`. The CSV is deliberately not bundled.
 
