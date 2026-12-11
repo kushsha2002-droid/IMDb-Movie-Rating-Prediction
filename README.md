@@ -6,7 +6,7 @@
 
 This regression case study examines associations between movie attributes and ratings in the **IMDb Top 1000** dataset using exploratory data analysis and multiple linear regression.
 
-> **Reconstruction & verification note:** This repository reconstructs a December 2025 Group 11 course project; the original submitted notebook has not been recovered. On **November 17, 2026**, the reconstructed code was run on the supplied IMDb Top 1000 CSV and **reproduced the historical OLS metrics to the reported precision**. Separate held-out test scores were also calculated; see [verified results](reports/verified_results.md).
+> **Note:** Rebuilt from a December 2025 group course project. On **November 17, 2026**, the rebuilt code was run on the supplied IMDb Top 1000 CSV and **reproduced the originally reported OLS metrics to the reported precision**. Separate held-out test scores were also calculated; see [verified results](reports/verified_results.md).
 
 ## Research question and features
 
@@ -14,7 +14,7 @@ This regression case study examines associations between movie attributes and ra
 
 ## Verified regression results
 
-The original coursework's rounded **in-sample OLS statistics have been reproduced** using the 1,000-movie dataset and the reconstructed regression pipeline:
+The rounded **in-sample OLS statistics from the original coursework have been reproduced** using the 1,000-movie dataset and the rebuilt regression pipeline:
 
 | In-sample measure | Reproduced |
 |---|---:|
@@ -79,11 +79,11 @@ The `images/` charts are SVG reproductions of the Python-generated PNG figures; 
 
 ## Limitations
 
-- The rounded in-sample statistics were reproduced on the supplied CSV, but the original submitted notebook remains unavailable. Results may change with a different dataset version or preprocessing.
+- The rounded in-sample statistics were reproduced on the supplied CSV. Results may change with a different dataset version or preprocessing.
 - IMDb Top 1000 is a selected high-rated sample, not a random sample of every movie.
 - Variables such as votes, gross revenue, and critic scores can be observed only after release; this is explanatory modeling, not a trustworthy pre-release forecasting system.
 - Consider transformation of skewed predictors, tests of model assumptions, multicollinearity checks, cross-validation, and alternative regression models for future work.
 
 ## Academic context
 
-Adapted for a personal portfolio from a December 2025 course group project (Group 11). This repository is a **reconstruction**, not a copy of the originally submitted code.
+Adapted for a personal portfolio from a December 2025 course group project. The code here was rewritten for portfolio use and is not a copy of the originally submitted code.
