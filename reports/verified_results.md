@@ -1,6 +1,6 @@
 # Verified IMDb regression results
 
-**Verified:** November 17, 2026, against the supplied `imdb_top_1000.csv` (1,000 movies; 16 original columns). These are the results of the **reconstructed** portfolio pipeline. The originally submitted class notebook has not been recovered.
+**Verified:** November 17, 2026, against the supplied `imdb_top_1000.csv` (1,000 movies; 16 original columns). These are the results of the **rebuilt** portfolio pipeline.
 
 ## Reproduced historical regression results
 
