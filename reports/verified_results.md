@@ -49,4 +49,4 @@ The script writes metrics, a statsmodels OLS summary, and charts to `outputs/`. 
 
 ## Interpretive cautions
 
-This is an observational study of the **IMDb Top 1000**, a selected collection rather than a representative random sample of movies. Revenue, critic scores, and vote counts generally aren't available before release, so the model should not be presented as a pre-release prediction system. Coefficients do not imply causality. The code is a reconstruction even though its rounded in-sample results match the earlier reported assignment numbers.
+This is an observational study of the **IMDb Top 1000**, a selected collection rather than a representative random sample of movies. Revenue, critic scores, and vote counts generally aren't available before release, so the model should not be presented as a pre-release prediction system. Coefficients do not imply causality. The code is a reconstruction even though its rounded in-sample results match the numbers reported in the original group analysis.
